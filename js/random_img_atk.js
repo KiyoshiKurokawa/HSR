@@ -2,7 +2,8 @@ const relicsSets = {
     "Musketeer of Wild Wheat": 102,
     "Prisoner in Deep Confinement": 116,
     "The Wind-Soaring Valorous": 120,
-    "Hero of Triumphant Song": 123
+    "Hero of Triumphant Song": 123,
+    "As Navigator Isee Sees it": 131
 };
 
 const relicsPieces = {
